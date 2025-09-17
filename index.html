@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Image Processing</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">Mayvel</a>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 style="text-align:center; color: white; margin-top: 20px;">Image Processing</h2>
+        <div class="container">
+            <section class="image-upload-section">
+                <div class="upload-area" id="uploadArea" style="text-align:center;">
+                    <p>Drag and drop an image here</p>
+                    <p>or</p>
+                    <button class="upload-btn" id="uploadBtn">Click to Upload</button>
+                    <input type="file" id="fileInput" accept="image/*" hidden />
+                </div>
+                <button id="submitBtn" style="display:none; margin-top: 10px;">Submit</button>
+                <div class="image-preview" id="imagePreview">
+                    <img src="#" alt="Image Preview" class="responsive-image" id="previewImage" />
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p style="position: fixed; bottom: 0; width: 100%; text-align: center; margin: 0; padding: 10px 0; background-color: #333; color: white;">@2025 Mayvel All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
